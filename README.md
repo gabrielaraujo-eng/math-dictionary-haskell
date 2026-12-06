@@ -14,16 +14,6 @@ Projeto educacional de terminal que organiza fórmulas de álgebra, geometria e 
 - `src/Main.hs`: ponto de entrada e exemplos de uso.
 - `math-dictionary.cabal`: configuração do pacote Cabal.
 
-## Requisitos e execução
-
-Instale o [GHC](https://www.haskell.org/ghc/) e o [Cabal](https://www.haskell.org/cabal/), então execute:
-
-```bash
-git clone https://github.com/gabrielaraujo-eng/math-dictionary-haskell.git
-cd math-dictionary-haskell
-cabal run math-dictionary
-```
-
 ## GitHub Pages
 
 O workflow em `.github/workflows/pages.yml` publica a página de apresentação. Para ativar a publicação pela primeira vez, abra **Settings → Pages** no repositório e selecione **GitHub Actions** como fonte.
