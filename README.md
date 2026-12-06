@@ -3,6 +3,7 @@
 
 
 Projeto educacional de terminal que organiza fórmulas de álgebra, geometria e estatística em módulos Haskell. Esta pasta é um projeto de programação, não uma aplicação web; a página do GitHub Pages funciona como uma apresentação do código.
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/math-dictionary-haskell)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/math-dictionary-haskell)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/math-dictionary-haskell)
