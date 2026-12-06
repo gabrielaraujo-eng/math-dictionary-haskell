@@ -8,7 +8,6 @@ Projeto educacional de terminal que organiza fórmulas de álgebra, geometria e 
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/math-dictionary-haskell)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/math-dictionary-haskell)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/math-dictionary-haskell)
-![Link Checker](https://github.com/gabrielaraujo-eng/math-dictionary-haskell/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/math-dictionary-haskell/actions/workflows/pages.yml/badge.svg)
 
 ## Estrutura
