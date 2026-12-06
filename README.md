@@ -1,6 +1,7 @@
 # Dicionário de Matemática em Haskell
 
 Projeto educacional de terminal que organiza fórmulas de álgebra, geometria e estatística em módulos Haskell. Esta pasta é um projeto de programação, não uma aplicação web; a página do GitHub Pages funciona como uma apresentação do código.
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/math-dictionary-haskell)
 
 ## Estrutura
 
